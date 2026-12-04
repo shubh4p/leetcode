@@ -23,6 +23,7 @@
 | [0014-longest-common-prefix](https://github.com/shubh4p/leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shubh4p/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shubh4p/leetcode/tree/master/0027-remove-element) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shubh4p/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Trie
 |  |
 | ------- |
@@ -80,4 +81,8 @@
 | [1148-article-views-i](https://github.com/shubh4p/leetcode/tree/master/1148-article-views-i) |
 | [1158-market-analysis-i](https://github.com/shubh4p/leetcode/tree/master/1158-market-analysis-i) |
 | [1164-product-price-at-a-given-date](https://github.com/shubh4p/leetcode/tree/master/1164-product-price-at-a-given-date) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shubh4p/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
