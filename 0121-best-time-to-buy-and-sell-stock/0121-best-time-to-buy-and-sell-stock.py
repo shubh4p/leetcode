@@ -10,7 +10,6 @@ class Solution:
 
         return max_profit
 
-        return max_profit
 
 
         
