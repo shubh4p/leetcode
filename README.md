@@ -36,6 +36,7 @@
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
 ## Trie
 |  |
 | ------- |
@@ -151,6 +152,7 @@
 | [0015-3sum](https://github.com/shubh4p/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shubh4p/leetcode/tree/master/0016-3sum-closest) |
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
+| [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
 ## Binary Search
 |  |
 | ------- |
@@ -159,4 +161,13 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
+## Bucket Sort
+|  |
+| ------- |
+| [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
+## Ordered Set
+|  |
+| ------- |
+| [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
