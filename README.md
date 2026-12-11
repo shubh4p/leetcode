@@ -6,6 +6,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/shubh4p/leetcode/tree/master/0013-roman-to-integer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shubh4p/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 ## Math
 |  |
 | ------- |
@@ -32,6 +33,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubh4p/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/shubh4p/leetcode/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
+| [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 ## Trie
 |  |
 | ------- |
@@ -146,6 +148,7 @@
 | ------- |
 | [0015-3sum](https://github.com/shubh4p/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shubh4p/leetcode/tree/master/0016-3sum-closest) |
+| [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 ## Binary Search
 |  |
 | ------- |
