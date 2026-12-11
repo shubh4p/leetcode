@@ -7,6 +7,7 @@
 | [0013-roman-to-integer](https://github.com/shubh4p/leetcode/tree/master/0013-roman-to-integer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shubh4p/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Math
 |  |
 | ------- |
@@ -34,6 +35,7 @@
 | [0136-single-number](https://github.com/shubh4p/leetcode/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Trie
 |  |
 | ------- |
@@ -153,4 +155,8 @@
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
