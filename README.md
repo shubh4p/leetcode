@@ -135,6 +135,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/shubh4p/leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0190-reverse-bits](https://github.com/shubh4p/leetcode/tree/master/0190-reverse-bits) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/shubh4p/leetcode/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/shubh4p/leetcode/tree/master/0190-reverse-bits) |
 ## Sorting
 |  |
 | ------- |
