@@ -13,6 +13,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/shubh4p/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/shubh4p/leetcode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/shubh4p/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/shubh4p/leetcode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/shubh4p/leetcode/tree/master/0509-fibonacci-number) |
 ## String
@@ -175,6 +176,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/shubh4p/leetcode/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
 ## Sliding Window
 |  |
@@ -202,4 +204,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/shubh4p/leetcode/tree/master/0509-fibonacci-number) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/shubh4p/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
