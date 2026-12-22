@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/shubh4p/leetcode/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/shubh4p/leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/shubh4p/leetcode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/shubh4p/leetcode/tree/master/0509-fibonacci-number) |
 ## String
@@ -35,6 +36,7 @@
 | [0016-3sum-closest](https://github.com/shubh4p/leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shubh4p/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shubh4p/leetcode/tree/master/0027-remove-element) |
+| [0066-plus-one](https://github.com/shubh4p/leetcode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubh4p/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/shubh4p/leetcode/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
