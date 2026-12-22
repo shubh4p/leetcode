@@ -8,6 +8,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/shubh4p/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/shubh4p/leetcode/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -28,6 +29,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/shubh4p/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/shubh4p/leetcode/tree/master/0165-compare-version-numbers) |
 | [0179-largest-number](https://github.com/shubh4p/leetcode/tree/master/0179-largest-number) |
+| [0242-valid-anagram](https://github.com/shubh4p/leetcode/tree/master/0242-valid-anagram) |
 ## Array
 |  |
 | ------- |
@@ -179,6 +181,7 @@
 | [0179-largest-number](https://github.com/shubh4p/leetcode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 | [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
+| [0242-valid-anagram](https://github.com/shubh4p/leetcode/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
 | ------- |
