@@ -9,6 +9,7 @@
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/shubh4p/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
@@ -16,6 +17,7 @@
 | [0066-plus-one](https://github.com/shubh4p/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/shubh4p/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/shubh4p/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/shubh4p/leetcode/tree/master/0509-fibonacci-number) |
 ## String
 |  |
@@ -50,6 +52,7 @@
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
+| [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 ## Trie
 |  |
 | ------- |
@@ -171,6 +174,7 @@
 | ------- |
 | [0136-single-number](https://github.com/shubh4p/leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/shubh4p/leetcode/tree/master/0190-reverse-bits) |
+| [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
@@ -182,11 +186,13 @@
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 | [0220-contains-duplicate-iii](https://github.com/shubh4p/leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0242-valid-anagram](https://github.com/shubh4p/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/shubh4p/leetcode/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
+| [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 ## Sliding Window
 |  |
 | ------- |
