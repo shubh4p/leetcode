@@ -38,6 +38,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shubh4p/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shubh4p/leetcode/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/shubh4p/leetcode/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/shubh4p/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubh4p/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/shubh4p/leetcode/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/shubh4p/leetcode/tree/master/0162-find-peak-element) |
@@ -76,6 +77,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shubh4p/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shubh4p/leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shubh4p/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0088-merge-sorted-array](https://github.com/shubh4p/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/shubh4p/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/shubh4p/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shubh4p/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -170,6 +172,7 @@
 | ------- |
 | [0015-3sum](https://github.com/shubh4p/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shubh4p/leetcode/tree/master/0016-3sum-closest) |
+| [0088-merge-sorted-array](https://github.com/shubh4p/leetcode/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/shubh4p/leetcode/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/shubh4p/leetcode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
