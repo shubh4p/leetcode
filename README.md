@@ -9,6 +9,7 @@
 | [0217-contains-duplicate](https://github.com/shubh4p/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shubh4p/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/shubh4p/leetcode/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/shubh4p/leetcode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -17,6 +18,7 @@
 | [0066-plus-one](https://github.com/shubh4p/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/shubh4p/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/shubh4p/leetcode/tree/master/0189-rotate-array) |
+| [0264-ugly-number-ii](https://github.com/shubh4p/leetcode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/shubh4p/leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/shubh4p/leetcode/tree/master/0509-fibonacci-number) |
 ## String
@@ -130,6 +132,7 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubh4p/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0264-ugly-number-ii](https://github.com/shubh4p/leetcode/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/shubh4p/leetcode/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
@@ -156,6 +159,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/shubh4p/leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0264-ugly-number-ii](https://github.com/shubh4p/leetcode/tree/master/0264-ugly-number-ii) |
 ## Merge Sort
 |  |
 | ------- |
